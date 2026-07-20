@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — WinSecure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="logos/winsecure.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logos/winsecure.svg" alt="">WinSecure <span class="ver"></span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="install.html">Install</a>
+      <a href="why.html">Why</a>
+      <a href="changelog.html">Changelog</a>
+      <span class="cur">FAQ</span>
+      <a href="#">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap pagehead">
+  <span class="kicker">FAQ</span>
+  <h1>Common questions</h1>
+  <p class="lede">If something's missing, open an Ticket in the discord — we read every one.</p>
+</div>
+
+<div class="wrap content" style="margin-top:30px">
+
+  <div class="qa">
+    <h2>Is it safe?</h2>
+    <p>
+      WinSecure only applies documented settings from the Microsoft, CIS and
+      DoD hardening guides. The source is on GitHub, the app phones nothing
+      home, and every change is recorded so it can be undone (we do have some undocumented tweaks so apply them at your own risk).
+    </p>
+  </div>
+
+  <div class="qa">
+    <h2>Can I undo the changes?</h2>
+    <p>
+      Yes, all of them. Per module or everything at once.
+      The undo history is kept as a plain file in the downloads folder.
+    </p>
+  </div>
+
+  <div class="qa">
+    <h2>Will it break Windows Update, or my apps?</h2>
+    <p>
+      The default selection avoids anything known to break updates or common
+      software. The handful of aggressive tweaks that can break things are off
+      by default and labeled as such. Read before ticking, as always.
+    </p>
+  </div>
+
+  <div class="qa">
+    <h2>Do I need Windows Defender?</h2>
+    <p>
+      No. The Defender module is only applied when Defender is the active
+      antivirus. With a third party AV those tweaks are skipped.
+    </p>
+  </div>
+
+  <div class="qa">
+    <h2>Which Windows versions are supported?</h2>
+    <p>
+      Windows 10 (including LTSC) and Windows 11 up to the current release.
+   </p>
+  </div>
+
+  <div class="qa">
+    <h2>Do I need to know PowerShell?</h2>
+    <p>No. Only the one install command. Everything after that is checkboxes.</p>
+  </div>
+
+  <div class="qa">
+    <h2>Is it really free?</h2>
+    <p>
+      Yes. MIT license, no paid tier, no donations popup. If you want to
+      support it, star the repo or report bugs.
+    </p>
+  </div>
+
+  <div class="qa">
+    <h2>Something else?</h2>
+    <p>
+      Open an issue on <a href="#">GitHub</a>. Bug reports with the app's log
+      file attached get fixed the fastest.
+    </p>
+  </div>
+
+</div>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 WinSecure · MIT license</span>
+    <span><a href="#">GitHub</a> · <a href="#">Docs</a> · <a href="changelog.html">Changelog</a></span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

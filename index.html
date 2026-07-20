@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WinSecure — Harden Windows in One Click</title>
+<meta name="description" content="WinSecure is a free and open-source hardening tool for Windows 10 and 11. Pick your tweaks, press Apply, undo anything later.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="logos/winsecure.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logos/winsecure.svg" alt="">WinSecure <span class="ver"></span></a>
+    <nav>
+      <span class="cur">Home</span>
+      <a href="install.html">Install</a>
+      <a href="why.html">Why</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="#">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Harden Windows in One Click</h1>
+    <p class="sub">
+      WinSecure is a free and open-source tool for Windows 10 and 11.
+      Monitor what your system exposes, pick the tweaks you care about, and
+      apply documented fixes in seconds. Make windows yours again.
+    </p>
+    <div class="dl">
+      <a href="install.html">Free Download</a><a href="install.html">Windows&ensp;▾</a>
+    </div>
+    <p class="stats">Version: <b>1</b> &ensp; License: <b>MIT</b> &ensp; Developer: <b>Onymouss</b></p>
+  </div>
+</section>
+
+<div class="appshot">
+  <div class="as">
+    <div class="as-title">
+      <span>WinSecure</span>
+      <span class="dots">— ▢ ✕</span>
+    </div>
+    <div class="as-body">
+
+      <div class="as-rail">
+        <span class="on">⌂</span>
+        <span>▤</span>
+        <span>◎</span>
+        <span>⊞</span>
+        <span>↺</span>
+        <span>○</span>
+      </div>
+
+      <div class="as-left">
+        <div class="as-status">
+          <img src="logos/winsecure.svg" alt="">
+          <div>
+            <b>Protected</b>
+            <span>Hardening score</span>
+          </div>
+          <span class="pct">82</span>
+        </div>
+
+        <div class="as-search"><span>Search 148+ tweaks…</span><span>⌕</span></div>
+
+        <ul class="as-mods">
+          <li><span class="tgl on"></span> Windows Defender <span class="cnt">24</span></li>
+          <li><span class="tgl on"></span> Privacy &amp; telemetry <span class="cnt">38</span></li>
+          <li><span class="tgl on"></span> Debloat Store apps <span class="cnt">42</span></li>
+          <li><span class="tgl"></span> Edge &amp; browser <span class="cnt">17</span></li>
+          <li><span class="tgl on"></span> Firewall rules <span class="cnt">12</span></li>
+          <li><span class="tgl on"></span> SmartScreen &amp; UAC <span class="cnt">9</span></li>
+          <li><span class="tgl"></span> Copilot / Recall <span class="cnt">6</span></li>
+        </ul>
+      </div>
+
+      <div class="as-main">
+        <div class="as-mainhead">
+          <b>Tweak activity</b>
+          <span>Advanced view ▾</span>
+        </div>
+        <div class="as-cols">
+          <span></span><span>Tweak</span><span>Module</span><span>Change</span><span style="text-align:right">When</span>
+        </div>
+        <div class="as-row"><span class="st ok">●</span><span>Disable diagnostic data</span><span class="mod">Privacy</span><span class="chg">AllowTelemetry 3 → 0</span><span class="tm">just now</span></div>
+        <div class="as-row"><span class="st ok">●</span><span>Disable advertising ID</span><span class="mod">Privacy</span><span class="chg">DisabledByGroupPolicy 0 → 1</span><span class="tm">just now</span></div>
+        <div class="as-row"><span class="st ok">●</span><span>Disable activity history</span><span class="mod">Privacy</span><span class="chg">PublishUserActivities 1 → 0</span><span class="tm">just now</span></div>
+        <div class="as-row"><span class="st ok">●</span><span>Enable ASR rules (13)</span><span class="mod">Defender</span><span class="chg">Set-MpPreference -AsrRules…</span><span class="tm">1 min ago</span></div>
+        <div class="as-row"><span class="st ok">●</span><span>Controlled folder access</span><span class="mod">Defender</span><span class="chg">EnableControlledFolderAccess 1</span><span class="tm">1 min ago</span></div>
+        <div class="as-row"><span class="st ok">●</span><span>Block PUA downloads</span><span class="mod">Defender</span><span class="chg">PUAProtection 0 → 1</span><span class="tm">1 min ago</span></div>
+        <div class="as-row"><span class="st ok">●</span><span>Remove Xbox Game Bar</span><span class="mod">Debloat</span><span class="chg">Remove-AppxPackage XboxGamingOverlay</span><span class="tm">2 min ago</span></div>
+        <div class="as-row"><span class="st ok">●</span><span>Remove Cortana</span><span class="mod">Debloat</span><span class="chg">Remove-AppxPackage 549981C3F5F10</span><span class="tm">2 min ago</span></div>
+        <div class="as-row"><span class="st ok">●</span><span>Block inbound SMBv1</span><span class="mod">Firewall</span><span class="chg">New-NetFirewallRule -Direction Inbound…</span><span class="tm">2 min ago</span></div>
+        <div class="as-row"><span class="st ok">●</span><span>Disable NetBIOS over TCP/IP</span><span class="mod">Firewall</span><span class="chg">NetbiosOptions 0 → 2</span><span class="tm">2 min ago</span></div>
+        <div class="as-row"><span class="st ok">●</span><span>UAC: always notify</span><span class="mod">UAC</span><span class="chg">ConsentPromptBehaviorAdmin 5 → 2</span><span class="tm">3 min ago</span></div>
+        <div class="as-row"><span class="st pend">○</span><span>Disable cloud clipboard</span><span class="mod">Privacy</span><span class="chg">AllowCrossDeviceClipboard → 0</span><span class="tm">pending</span></div>
+        <div class="as-row"><span class="st pend">○</span><span>SmartScreen for downloads</span><span class="mod">UAC</span><span class="chg">EnableSmartScreen → 1</span><span class="tm">pending</span></div>
+        <div class="as-row"><span class="st pend">○</span><span>Needs reboot: LSA protection</span><span class="mod">Defender</span><span class="chg">RunAsPPL → 1</span><span class="tm">on reboot</span></div>
+      </div>
+
+    </div>
+  </div>
+  <p class="caption">Every change is listed with the what it does</p>
+</div>
+
+<div class="wrap feats">
+
+  <div class="feat">
+    <div class="feat-txt">
+      <h2>See every change before it happens</h2>
+      <p>
+        Nothing is touched until you press Apply. The review button shows each
+        pending. No mystery scripts.
+      </p>
+    </div>
+    <div class="frag">
+      <div class="frag-head"><b>Pending changes</b><span>12 selected</span></div>
+      <div class="frag-row"><span>Disable telemetry</span><span class="mono-sm">HKLM\…\DataCollection\AllowTelemetry 3 → 0</span></div>
+      <div class="frag-row"><span>Disable ad ID</span><span class="mono-sm">HKLM\…\AdvertisingInfo\DisabledByGroupPolicy → 1</span></div>
+      <div class="frag-row"><span>Block SMBv1 inbound</span><span class="mono-sm">New-NetFirewallRule -Protocol TCP -LocalPort 445</span></div>
+      <div class="frag-row"><span>Remove Xbox Game Bar</span><span class="mono-sm">Remove-AppxPackage Microsoft.XboxGamingOverlay</span></div>
+      <div class="frag-row"><span class="right">Cancel</span><span class="frag-btn">Apply 12 tweaks</span></div>
+    </div>
+  </div>
+
+  <div class="feat">
+    <div class="feat-txt">
+      <h2>Undo anything, any time</h2>
+      <p>
+        You should create a restore point Before executing a tweak, but if not dont worry we drop a log file inside of the downloads folder of everything we have changed.      </p>
+    </div>
+    <div class="frag">
+      <div class="frag-head"><b>History</b><span>winsecure-undo.json</span></div>
+      <div class="frag-row"><span>Applied Privacy &amp; telemetry (38)</span><span class="right">Nov 12, 19:42</span><span class="frag-btn">Revert</span></div>
+      <div class="frag-row"><span>Applied Firewall rules (12)</span><span class="right">Nov 12, 19:41</span><span class="frag-btn">Revert</span></div>
+      <div class="frag-row"><span>Reverted Edge &amp; browser (17)</span><span class="right">Nov 03, 08:15</span><span class="frag-btn">Restore</span></div>
+      <div class="frag-row"><span>Applied Debloat Store apps (42)</span><span class="right">Oct 28, 22:03</span><span class="frag-btn">Revert</span></div>
+    </div>
+  </div>
+
+  <div class="feat">
+    <div class="feat-txt">
+      <h2>148+ tweaks, each one explained</h2>
+      <p>
+        Every tweak has a plain-English description of what it changes, where it
+        comes from, and what the trade-off is. The sources are public hardening
+        baselines: Microsoft Security Baselines, CIS benchmarks, and DoD STIGs.
+        Risky tweaks are off by default and labeled.
+      </p>
+    </div>
+    <div class="frag">
+      <div class="frag-head"><b>Disable Windows Recall</b><span class="tgl on" style="display:inline-block"></span></div>
+      <p class="desc">
+        Turns off Recall, which periodically captures screenshots of your
+        activity for AI search. Also removes its scheduled tasks and background
+        service. Safe to enable; you lose the Recall timeline feature.
+      </p>
+      <div class="frag-row"><span class="mono-sm">HKLM\SOFTWARE\Policies\Microsoft\Windows\WindowsAI\DisableAIDataAnalysis = 1</span></div>
+      <div class="frag-row"><span class="mono-sm">Disable-ScheduledTask "\Microsoft\Windows\WindowsAI\Recall"</span></div>
+      <div class="frag-row"><span>Source: Microsoft Security Baseline 24H2</span><span class="right">Reversible ✓</span></div>
+    </div>
+  </div>
+
+</div>
+
+<section class="getcmd">
+  <div class="wrap">
+    <h2>Install with one command</h2>
+    <p>Open PowerShell as administrator and paste. No installer, about 2 MB.</p>
+    <div class="cmd" data-copy='irm "https://winsecure.app/get" | iex'>
+      <code><span class="dim">PS&gt;</span> irm "https://winsecure.app/get" | iex</code>
+      <button type="button" class="copy">copy</button>
+    </div>
+    <p class="note">The script is short and signed — <a href="#">read it first</a> if you like. <a href="install.html">Full instructions</a></p>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 WinSecure · MIT license</span>
+    <span><a href="#">GitHub</a> · <a href="#">Docs</a> · <a href="changelog.html">Changelog</a></span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

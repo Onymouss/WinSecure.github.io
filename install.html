@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install — WinSecure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="logos/winsecure.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logos/winsecure.svg" alt="">WinSecure <span class="ver"></span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <span class="cur">Install</span>
+      <a href="why.html">Why</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="#">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap pagehead">
+  <span class="kicker">Install</span>
+  <h1>One command. That's it.</h1>
+  <p class="lede">
+    No installer, no bundled extras, about 2 MB. The script is signed and
+    short enough to read before you run it.
+  </p>
+</div>
+
+<div class="wrap content">
+  <div class="cmd" style="margin:34px 0 0" data-copy='irm "https://winsecure.app/get" | iex'>
+    <code><span class="dim">PS&gt;</span> irm "https://winsecure.app/get" | iex</code>
+    <button type="button" class="copy">copy</button>
+  </div>
+
+  <ol class="steps" style="margin-top:44px">
+    <li>
+      <b>Open PowerShell as administrator.</b><br>
+      Right-click the Start button and pick <b>Terminal (Admin)</b>. On
+      Windows 10 it's called Windows PowerShell (Admin).
+    </li>
+    <li>
+      <b>Paste the command and press Enter.</b><br>
+      Approve the UAC prompt. The script downloads WinSecure, verifies the
+      signature and starts it. Nothing is added to autostart.
+    </li>
+    <li>
+      <b>Tick your modules and press Apply.</b><br>
+      The defaults are a reasonable starting point. Some policies need a
+      reboot; the app tells you when that's the case.
+    </li>
+  </ol>
+
+  <section>
+    <h2>What Apply actually does</h2>
+    <p>
+      WinSecure changes settings through the normal administrative interfaces:
+      registry keys, group policy, PowerShell cmdlets and the Defender API. There
+      are no undocumented hacks, and nothing is patched or replaced on disk.
+    </p>
+  </section>
+
+  
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 WinSecure · MIT license</span>
+    <span><a href="#">GitHub</a> · <a href="#">Docs</a> · <a href="changelog.html">Changelog</a></span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

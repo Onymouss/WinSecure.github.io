@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why — WinSecure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="logos/winsecure.svg" type="image/svg+xml">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logos/winsecure.svg" alt="">WinSecure <span class="ver"></span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="install.html">Install</a>
+      <span class="cur">Why</span>
+      <a href="changelog.html">Changelog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="#">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap pagehead">
+  <span class="kicker">Why</span>
+  <h1>Why this exists</h1>
+</div>
+
+<div class="wrap content">
+  <p>
+    Windows defaults are chosen for the average of a billion users, which
+    means maximum compatibility and maximum data collection. That's a
+    reasonable business decision by Microsoft. It's just not the right
+    configuration for someone who cares about their privacy or their attack
+    surface.
+  </p>
+  <p>
+    The frustrating part is that the fixes are already known. Microsoft
+    publishes its own Security Baselines. CIS and the DoD publish hardening
+    guides. But actually applying them means hundreds of manual steps spread
+    over group policy, the registry and PowerShell, and some settings quietly
+    reset after feature updates. Almost nobody does this by hand twice.
+  </p>
+  <p>
+    WinSecure is those documents turned into checkboxes. Nothing more clever
+    than that. You can read what every tweak does, apply the ones you want,
+    and put everything back if you change your mind.
+  </p>
+
+  <section>
+    <h2>What it is not</h2>
+    <p>
+      It is not a "debloater" that rips out half the OS and breaks Windows
+      Update. It doesn't disable Defender, install a custom kernel, or apply
+      mystery "gaming optimizations". If a tweak is risky or breaks a feature
+      people use, it's off by default and clearly labeled.
+    </p>
+  </section>
+
+  <blockquote>
+    <p>
+      "Arguing that you don't care about the right to privacy because you
+      have nothing to hide is no different than saying you don't care about
+      free speech because you have nothing to say."
+    </p>
+    <span class="who">Edward Snowden</span>
+  </blockquote>
+
+  <p class="note" style="margin-top:52px">
+    Sold? <a href="install.html">Install it</a>, or read the
+    <a href="faq.html">FAQ</a> first.
+  </p>
+</div>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 WinSecure · MIT license</span>
+    <span><a href="#">GitHub</a> · <a href="#">Docs</a> · <a href="changelog.html">Changelog</a></span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
